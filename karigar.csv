@@ -1,0 +1,5 @@
+entry_id,karigar,weight_issued_g,purity,date_issued,weight_received_g,wastage_g,status
+K001,Raju,50.0,22K,2026-11-01,48.5,1.5,open
+K002,Shyam,30.0,22K,2026-11-05,29.2,0.8,open
+K003,Raju,20.0,22K,2026-10-15,19.5,0.5,closed
+K004,Mohan,15.0,18K,2026-11-08,0,0,open
